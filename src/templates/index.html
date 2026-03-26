@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Rebel Supply AI</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- 🔥 Header -->
+    <div class="header">
+        🚀 Rebel Supply AI
+    </div>
+
+    <!-- 🔥 Main layout -->
+    <div class="main">
+
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h3>Predict Sales</h3>
+
+            <label>Product</label>
+            <select id="product">
+                <option value="A">Product A</option>
+                <option value="B">Product B</option>
+            </select>
+
+            <label>Location</label>
+            <select id="location">
+                <option value="Mumbai">Mumbai</option>
+                <option value="Pune">Pune</option>
+            </select>
+
+            <label>Price</label>
+            <input type="number" id="price">
+
+            <label>Discount (%)</label>
+            <input type="number" id="discount">
+
+            <button onclick="predict()">Predict</button>
+
+            <h3 id="result"></h3>
+        </div>
+
+        <!-- Graph Area -->
+        <div class="content">
+
+            <div class="chart-box">
+                <h3>Sales vs Price</h3>
+                <canvas id="priceChart"></canvas>
+            </div>
+
+            <div class="chart-box">
+                <h3>Sales vs Discount</h3>
+                <canvas id="discountChart"></canvas>
+            </div>
+
+            <div class="chart-box">
+            <h3>Location vs Sales</h3>
+                <canvas id="locationChart"></canvas>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JS -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

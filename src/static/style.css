@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #121212;
+    color: white;
+}
+
+/* Header */
+.header {
+    background: #1b9aa5e8;
+    padding: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Main layout */
+.main {
+    display: flex;
+    height: calc(100vh - 60px);
+}
+
+/* Sidebar */
+.sidebar {
+    width: 260px;
+    background: #1e1e1e;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar input, .sidebar select {
+    margin-bottom: 12px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+.sidebar button {
+    padding: 10px;
+    background: #00adb5;
+    border: none;
+    color: white;
+    cursor: pointer;
+    
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    background: #00adb5;
+    transition: 0.3s;
+       
+}
+
+/* Content area */
+.content {
+    flex: 1;
+    padding: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 15px;
+    
+}
+
+.chart-box {
+    background: #1e1e1e;
+    padding: 10px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);  
+}
+
+canvas {
+    width: 100% !important;
+    height: 200px !important;
+}
+
+
+
+.sidebar button:hover {
+    box-shadow: 0 0 10px #00adb5;
+    transform: scale(1.05);
+}
+
+.chart-box:hover {
+    box-shadow: 0 0 15px rgba(0, 173, 181, 0.5);
+    transition: 0.3s;
+}
